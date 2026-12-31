@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "scoutsensei": { "type": "http", "url": "https://scoutsensei.com/mcp" }
+  }
+}

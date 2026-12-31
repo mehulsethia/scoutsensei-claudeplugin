@@ -1,0 +1,8 @@
+{
+  "name": "scoutsensei",
+  "owner": { "name": "ScoutSensei", "email": "hello@scoutsensei.com" },
+  "description": "The ScoutSensei plugin, from its makers.",
+  "plugins": [
+    { "name": "scoutsensei", "source": "./", "description": "Launch your product on ScoutSensei, follow your place, and scout what other makers launched." }
+  ]
+}
