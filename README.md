@@ -19,20 +19,9 @@ Launch your product on [ScoutSensei](https://scoutsensei.com), a weekly launch b
 | `launch-status` | Shows review status, place, upgoats and comments, with next steps |
 | `scout-products` | Searches launches, compares products and sums up a week |
 
-## Install
+## Getting started
 
-**Claude on the web or the desktop app:** open [your plugins](https://claude.ai/customize/plugins/yours), choose **Add**, then **Add marketplace**, and paste `https://github.com/mehulsethia/scoutsensei-claudeplugin`. Add ScoutSensei, then connect it under **Connectors** on its page and sign in.
-
-**Claude Code:**
-
-```sh
-claude plugin marketplace add mehulsethia/scoutsensei-claudeplugin
-claude plugin install scoutsensei@scoutsensei
-```
-
-Then type `/mcp`, choose ScoutSensei and sign in. You need a free ScoutSensei account.
-
-**ChatGPT, Cursor, Codex, Gemini CLI and others:** this plugin is for Claude, but the connector works there too. See [setup for every assistant](https://scoutsensei.com/assistants).
+Add ScoutSensei to Claude, then connect it and sign in. You need a free ScoutSensei account. The [setup guide](https://scoutsensei.com/assistants) has the steps for Claude and for other assistants.
 
 ## What it can and can't do
 

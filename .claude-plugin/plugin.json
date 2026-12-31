@@ -1,7 +1,7 @@
 {
   "name": "scoutsensei",
   "displayName": "ScoutSensei",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Launch your product on ScoutSensei, a weekly launch board for founders. Write and submit a listing, follow your place, and scout what other makers launched.",
   "author": { "name": "ScoutSensei", "url": "https://scoutsensei.com" },
   "homepage": "https://scoutsensei.com/assistants",
