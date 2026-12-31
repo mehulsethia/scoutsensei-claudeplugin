@@ -5,6 +5,10 @@
   "description": "Launch your product on ScoutSensei, a weekly launch board for founders. Write and submit a listing, follow your place, and scout what other makers launched.",
   "author": { "name": "ScoutSensei", "url": "https://scoutsensei.com" },
   "homepage": "https://scoutsensei.com/assistants",
+  "repository": "https://github.com/mehulsethia/scoutsensei-claudeplugin",
+  "documentationUrl": "https://scoutsensei.com/assistants",
+  "supportUrl": "https://scoutsensei.com/contact",
+  "termsOfServiceUrl": "https://scoutsensei.com/terms",
   "privacyPolicyUrl": "https://scoutsensei.com/privacy",
   "license": "MIT",
   "keywords": ["product launch", "launch board", "founders", "indie makers", "startups", "product discovery"]
